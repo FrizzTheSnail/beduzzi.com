@@ -20,7 +20,10 @@ nav a { display: inline-block; padding: .5rem; }
 a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 .skip { position: absolute; transform: translateY(-200%); background: #f4faf7; color: #14201b; padding: .5rem; }
 .skip:focus { transform: none; }
-section + section { border-top: 1px solid #103c2c; margin-top: 2rem; }
 .licenses { overflow-wrap: anywhere; }
 .licenses pre { white-space: pre-wrap; font: inherit; }
 .licenses li { margin-block: .35rem; }
+.languages { gap: .25rem; margin-bottom: 1.25rem; }
+.languages a { padding: .5rem 1rem; border-radius: 2rem; }
+.languages [aria-current] { background: #103c2c; color: white; text-decoration: none; font-weight: 600; }
+header [aria-current] { color: white; font-weight: 700; }
